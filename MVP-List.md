@@ -13,21 +13,21 @@
 * Users can login using the demo login button
 * Only have access to the Splash page when user having login
 
-## 3. Notes(09/23/2021, 2 days)
+## 3. Notes (09/23/2021, 2 days)
 * Logged in users can create, edit and delete notes
 * Logged in users will see a preview of their notes right when they log in
 * Notes can be move between notebooks
 
-## 4. Notebook(09/25/2021, 1 day)
+## 4. Notebook (09/25/2021, 1 day)
 * Logged in users can create, update and delete notebooks
 * Logged in users can see the notes in their notebooks
 
-## 5. Hashtags(09/26/2021, 1 day)
+## 5. Hashtags (09/26/2021, 1 day)
 * Logged in users can create, update and delete tags
 * Logged in users can only see their own tags
 * Logged in users can tag only their own notes and notebook
 
-## 6. Rich Text Editing(09/27/2021, 2 days)
+## 6. Rich Text Editing (09/27/2021, 2 days)
 * Logged in users will have the option to style the text they write
   * Font size
   * Font color
