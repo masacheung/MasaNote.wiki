@@ -15,3 +15,16 @@ Schema
 * index on email, unique: true
 * index on username, unique: true
 * index on session_token, unique: true
+
+# `Notes`
+
+# `Notebooks`
+
+# `Tags`
+
+# `Note_Tags` (Join Table)
+
+
+
+
+
