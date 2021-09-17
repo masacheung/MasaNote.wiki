@@ -22,7 +22,7 @@
 * Logged in users can create, update and delete notebooks
 * Logged in users can see the notes in their notebooks
 
-## 5. Tags(09/26/2021, 1 day)
+## 5. Hashtags(09/26/2021, 1 day)
 * Logged in users can create, update and delete tags
 * Logged in users can only see their own tags
 * Logged in users can tag only their own notes and notebook
