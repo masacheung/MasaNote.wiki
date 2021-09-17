@@ -1,6 +1,9 @@
 # MVP List
-***
+
 MasaNote, a Evernote clone, is a note application that allows users to save their note of text in the website.
+
+***
+
 
 ## 1. Hosting on Heroku (09/20/2021, 1 day)
 
