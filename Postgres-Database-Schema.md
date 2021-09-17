@@ -10,9 +10,9 @@
 | `created_at`       | datetime    | not null                      |
 | `updated_at`       | datetime    | not null                      |
 
-* index on email, unique: true
-* index on username, unique: true
-* index on session_token, unique: true
+* Index on email, unique: true
+* Index on username, unique: true
+* Index on session_token, unique: true
 
 # `Notes`
 | **column name** | **data type** | **details**                    |
@@ -25,8 +25,8 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* index on user_id
-* index on notebook_id
+* Index on user_id
+* Index on notebook_id
 
 # `Notebooks`
 | **column name** | **data type** | **details**                    |
@@ -37,6 +37,9 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
+* Index on user_id
+* Title does not have to be unique
+
 # `Tags`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
@@ -46,13 +49,18 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
+* Index on user_id
+* [name, user_id], unique need to be true
+
 # `Note_Tags` (Join Table)
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `tag_id`        | integer       | not null, indexed, foreign key |
-| `user_id`       | integer       | not null, indexed, foreign key |
+| `note_id`       | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
+* Index on tag_id
+* Index on note_id
 
