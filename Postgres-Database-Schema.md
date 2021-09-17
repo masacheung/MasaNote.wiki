@@ -53,14 +53,12 @@
 * [name, user_id], unique need to be true
 
 # `Note_Tags` (Join Table)
-| **column name** | **data type** | **details**                    |
-|-----------------|---------------|--------------------------------|
-| `id`            | integer       | not null, primary key          |
-| `tag_id`        | integer       | not null, indexed, foreign key |
-| `note_id`       | integer       | not null, indexed, foreign key |
-| `created_at`    | datetime      | not null                       |
-| `updated_at`    | datetime      | not null                       |
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `tag_id`        | integer       | not null, foreign key |
+| `note_id`       | integer       | not null, foreign key |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
 
-* Index on tag_id
-* Index on note_id
 
