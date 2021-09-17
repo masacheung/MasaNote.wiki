@@ -21,11 +21,14 @@ Schema
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `title`         | string        | not null                       |
-| `body`          | string        | not null                       |
+| `body`          | string        |                                |
 | `user_id`       | integer       | not null, indexed, foreign key |
 | `notebook_id`   | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+
+*index on user_id
+*index on notebook_id
 
 # `Notebooks`
 
