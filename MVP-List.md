@@ -29,10 +29,10 @@
 
 ## 6. Rich Text Editing(09/27/2021, 2 days)
 * Logged in users will have the option to style the text they write
-* * Font size
-* * Font color
-* * Font family
-* * Highlight
-* * Bold, italic, Unerline
+  * Font size
+  * Font color
+  * Font family
+  * Highlight
+  * Bold, italic, Unerline
 
 ## 7. Production README (09/29/2021, 1 day)
