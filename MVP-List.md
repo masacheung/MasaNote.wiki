@@ -1,6 +1,6 @@
 # MVP List
 
-MasaNote, a Evernote clone, is a note application that allows users to save their note of text in the website.
+### MasaNote, a Evernote clone. In this application, users will be able to create beautiful notes with custom styling, store them in notebooks, and categorize them by tags
 
 ***
 
