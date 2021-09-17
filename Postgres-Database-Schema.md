@@ -27,8 +27,8 @@ Schema
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-*index on user_id
-*index on notebook_id
+* index on user_id
+* index on notebook_id
 
 # `Notebooks`
 
