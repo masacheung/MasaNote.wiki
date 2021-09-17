@@ -61,4 +61,4 @@
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
-
+* [tag_id, note_id], unique need to be true
