@@ -7,7 +7,7 @@
 
 ## 1. Hosting on Heroku (09/20/2021, 1 day)
 
-## 2. New account creation, login, and guest/demo login (09/21/2021, 2 days)
+## 2. User Authentication (09/21/2021, 2 days)
 * Users can create, username and password
 * Users can login and logout
 * Users can login using the demo login button
@@ -33,8 +33,3 @@
 * * Underline
 
 ## 7. Production README (09/29/2021, 1 day)
-
-
-
-
-
