@@ -33,6 +33,6 @@
   * Font color
   * Font family
   * Highlight
-  * Bold, italic, Unerline
+  * Bold, italic, Underline
 
 ## 7. Production README (09/29/2021, 1 day)
