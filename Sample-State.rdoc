@@ -1,4 +1,4 @@
-{
+ {
      entities: {
                 users: {
                         1: {
@@ -10,4 +10,4 @@
                             username: "yu_huan"
                          }
                   }
-}
+ }
