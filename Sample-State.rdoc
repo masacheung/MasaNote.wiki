@@ -3,11 +3,30 @@
                 users: {
                         1: {
                             id: 1,
+                            email: "masa@gmail.com",
                             username: "masa"
                          }
                         2: {
                             id: 2,
+                            email: "yu_huan@gmail.com",
                             username: "yu_huan"
                          }
-                  }
+                  },
+                notes: {
+                        1: {
+                            id: 1,
+                            title: "First Note",
+                            body: "Hi",
+                            user_id: 1,
+                            notebook_id: 1,
+
+                         }
+                        2: {
+                            id: 2,
+                            email: "Second Note",
+                            body: "Hi",
+                            user_id: 2,
+                            notebook_id: 2,
+                         }
+
  }
