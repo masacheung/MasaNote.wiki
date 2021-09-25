@@ -1,14 +1,13 @@
+* `/`
+  * `Splash`
+
 * `/login`
-  * `sign in page`
+  * `SessionForm`
+-login existing user (includes button for demo login)
 
-* `/signup`
-  * `sign up form`
-
-* `/user`
-  * `sidebar`
-    * `notes`
-    * `notebooks`
-    * `tage`
+* `/singup`
+  * `SessionForm`
+-create new account
 
 * `/user/notes`
   * `all notes`
