@@ -20,17 +20,32 @@
 ### Logged In:
 
 * `/user/notes`
-  * `all notes`
-    * `single note`
+  * `NotesIndexContainer`
+    * `NontesIndex`
 
 * `/user/notes/:id`
-  * `note form`
+  * `NotesContainer`
+    * `NotesIndex`
+  * `NotesEditorContainer`
+    * `NoteEditor`
 
 * `/user/notebooks`
-  * `all notebooks`
+  * `NotebooksIndexContainer`
+    * `NotebooksIndex`
 
-* `/user/notebooks/:id/notes`
-  * `/user/notebooks/:id/notes/:id`
+* `/user/notebooks/:id`
+  * `NotesContainer`
+    * `NotesIndex`
+      * Listing only notes that are part of the notebook
+  * `NotesEditorContainer`
+    * `NoteEditor`
 
-* `/user/tags/:id/notes`
-  * `all notes under this tag`
+* `/user/tags/`
+  * `TagsIndex`
+
+* `/user/tags/tagId`
+  * `NotesContainer`
+    * `NotesIndex`
+      * Listing only notes that are tagged by the tag
+  * NotesEditorContainer
+    * `NoteEditor`
