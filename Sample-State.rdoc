@@ -52,7 +52,7 @@
                        user_id: 1,
                     }
              },
-            Note_tags: {
+            noteTags: {
                    1: {
                        id: 1,
                        tag_id: 1,
