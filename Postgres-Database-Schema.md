@@ -27,8 +27,8 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* Index on user_id - Notes belong to an user
-* Index on notebook_id - Notes belong to a notebook
+* Index on `user_id` - Notes belong to an user
+* Index on `notebook_id` - Notes belong to a notebook
 
 # `notebooks`
 | **column name** | **data type** | **details**                    |
@@ -39,7 +39,7 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* Index on user_id - notebooks belong to user
+* Index on `user_id` - notebooks belong to user
 * Title does not have to be unique 
 * Notebooks have many notes
 
@@ -52,8 +52,8 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* Index on user_id - Tags belong to user
-* [name, user_id], unique need to be true
+* Index on `user_id` - Tags belong to user
+* [name, `user_id`], unique need to be true
 
 # `note_tags` (Join Table)
 | **column name** | **data type** | **details**           |
@@ -66,4 +66,4 @@
 
 * Note Tags belong to a note
 * Note Tags belong to a tag
-* [tag_id, note_id], unique need to be true
+* [`tag_id`, `note_id`], unique need to be true
