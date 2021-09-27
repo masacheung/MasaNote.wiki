@@ -4,6 +4,16 @@
     * Main Components
 
 ## Routes
+### Not Logged In:
+* `/`
+  * SplashPage
+    * Navbar
+* `login`
+  * LoginForm
+* `register`
+  * RegistrationForm
+
+### Logged In:
 
 * `/login`
   * `SessionForm`
