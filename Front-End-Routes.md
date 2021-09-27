@@ -1,5 +1,9 @@
-* `/`
-  * `Splash`
+## Components
+* Root
+  * App
+    * Main Components
+
+## Routes
 
 * `/login`
   * `SessionForm`
