@@ -11,11 +11,11 @@
 
 * `/login`
   * LoginForm
--login existing user (includes button for demo login)
+    * -login existing user (includes button for demo login)
 
 * `/register`
   * RegistrationForm
--create new account
+    * -create new account
 
 ### Logged In:
 
