@@ -8,20 +8,16 @@
 * `/`
   * SplashPage
     * Navbar
-* `login`
-  * LoginForm
-* `register`
-  * RegistrationForm
-
-### Logged In:
 
 * `/login`
-  * `SessionForm`
+  * LoginForm
 -login existing user (includes button for demo login)
 
-* `/singup`
-  * `SessionForm`
+* `/register`
+  * RegistrationForm
 -create new account
+
+### Logged In:
 
 * `/user/notes`
   * `all notes`
