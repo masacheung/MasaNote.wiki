@@ -1,4 +1,4 @@
-# `Users`
+# `users`
 
 |    **column name**   | **data type**   |             **details**           |
 |------------------|-------------|---------------------------------|
@@ -14,7 +14,7 @@
 * Index on username, unique: true
 * Index on session_token, unique: true
 
-# `Notes`
+# `notes`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
@@ -28,7 +28,7 @@
 * Index on user_id
 * Index on notebook_id
 
-# `Notebooks`
+# `notebooks`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
@@ -40,7 +40,7 @@
 * Index on user_id
 * Title does not have to be unique
 
-# `Tags`
+# `tags`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
@@ -52,7 +52,7 @@
 * Index on user_id
 * [name, user_id], unique need to be true
 
-# `Note_Tags` (Join Table)
+# `note_tags` (Join Table)
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
