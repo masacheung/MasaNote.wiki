@@ -36,7 +36,7 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `title`         | string        | not null                       |
+| `name`          | string        | not null, indexed              |
 | `user_id`       | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
@@ -44,7 +44,7 @@
 * Notebooks belong to user
 * Notebooks have many notes
 * Index on `user_id`
-* Title does not have to be unique 
+* index on `[:name, :user_id]` need to be unique
 
 
 # `tags`
