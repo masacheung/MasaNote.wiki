@@ -22,7 +22,7 @@
 * Logged in users can create, update and delete notebooks
 * Logged in users can see the notes in their notebooks
 
-## 5. Hashtags (10/02/2021, 1 day)
+## 5. Hashtags (10/04/2021, 1 day)
 * Logged in users can create, update and delete tags
 * Logged in users can only see their own tags
 * Logged in users can tag only their own notes and notebook
@@ -35,4 +35,4 @@
   * Highlight
   * Bold, italic, Underline
 
-## 7. Production README (10/06/2021, 1 day)
+## 7. Production README (10/07/2021, 1 day)
