@@ -9,4 +9,3 @@
 + [Backend Routes](https://github.com/masacheung/MasaNote/wiki/Backend-Routes)
 + [Sample State](https://github.com/masacheung/MasaNote/wiki/Sample-State)
 + [Front End Routes](https://github.com/masacheung/MasaNote/wiki/Front-End-Routes)
-+ [Wireframes](https://github.com/masacheung/MasaNote/wiki/Wireframes)
