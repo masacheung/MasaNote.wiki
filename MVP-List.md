@@ -19,7 +19,7 @@
 * Notes can be move between notebooks
 
 ## 4. Notebook (10/01/2021, 1 day)
-* Logged in users can create, update and delete notebooks
+* Logged in users can create and delete notebooks
 * Logged in users can see the notes in their notebooks
 
 ## 5. Hashtags (10/04/2021, 1 day)
