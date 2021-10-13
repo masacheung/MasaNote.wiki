@@ -11,7 +11,7 @@
 * Users can create, username and password
 * Users can login and logout
 * Users can login using the demo login button
-* Only have access to the Splash page when user having login
+* Only have access to the Splash page when user have not login
 
 ## 3. Notes (09/29/2021, 2 days)
 * Logged in users can create, edit and delete notes
